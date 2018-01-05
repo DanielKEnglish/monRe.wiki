@@ -4,4 +4,4 @@
 Welcome to the monRe wiki!
 
 ## Contents
-* User stories
+[User Stories](https://github.com/DanielKEnglish/monRe/wiki/User-Stories)
